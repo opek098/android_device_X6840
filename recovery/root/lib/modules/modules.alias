@@ -1,4 +1,6 @@
 # Aliases extracted from modules themselves.
+alias of:N*T*Cicnl9951c,fhd,dsi,vdo,hx,hx,90hz,t1002 icnl9951c_fhd_dsi_vdo_hx_hx_90hz_t1002
+alias of:N*T*Cicnl9951c,fhd,dsi,vdo,hx,hx,90hz,t1002C* icnl9951c_fhd_dsi_vdo_hx_hx_90hz_t1002
 alias of:N*T*Cmediatek,mt2701-auxadc mt6577_auxadc
 alias of:N*T*Cmediatek,mt2701-auxadcC* mt6577_auxadc
 alias of:N*T*Cmediatek,mt2712-auxadc mt6577_auxadc
@@ -35,6 +37,8 @@ alias of:N*T*Cmediatek,mt6358-keys mtk_pmic_keys
 alias of:N*T*Cmediatek,mt6358-keysC* mtk_pmic_keys
 alias of:N*T*Cmediatek,mt6357-keys mtk_pmic_keys
 alias of:N*T*Cmediatek,mt6357-keysC* mtk_pmic_keys
+alias of:N*T*Cnt36528a,hdp,dsi,vdo,tm,tm,120hz,x6840c nt36528a_hdp_dsi_vdo_tm_tm_120hz_x6840c
+alias of:N*T*Cnt36528a,hdp,dsi,vdo,tm,tm,120hz,x6840cC* nt36528a_hdp_dsi_vdo_tm_tm_120hz_x6840c
 alias of:N*T*Cmediatek,mt2701-pwrap mtk_pmic_wrap
 alias of:N*T*Cmediatek,mt2701-pwrapC* mtk_pmic_wrap
 alias of:N*T*Cmediatek,mt6739-pwrap mtk_pmic_wrap
@@ -190,6 +194,10 @@ alias of:N*T*Cmediatek,mt6991-disp-pwm0 pwm_mtk_disp
 alias of:N*T*Cmediatek,mt6991-disp-pwm0C* pwm_mtk_disp
 alias of:N*T*Cmediatek,mt6885-disp-pwm pwm_mtk_disp
 alias of:N*T*Cmediatek,mt6885-disp-pwmC* pwm_mtk_disp
+alias of:N*T*Cicnl9951c,fhd,dsi,vdo,tm,tm,90hz,t1002 icnl9951c_fhd_dsi_vdo_tm_tm_90hz_t1002
+alias of:N*T*Cicnl9951c,fhd,dsi,vdo,tm,tm,90hz,t1002C* icnl9951c_fhd_dsi_vdo_tm_tm_90hz_t1002
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,a681l ft8057m_hdp_dsi_vdo_txd_boe_120hz_a681l
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,a681lC* ft8057m_hdp_dsi_vdo_txd_boe_120hz_a681l
 alias of:N*T*Cmediatek,mt6357-dynamic_loading_throttling mtk_dynamic_loading_throttling
 alias of:N*T*Cmediatek,mt6357-dynamic_loading_throttlingC* mtk_dynamic_loading_throttling
 alias of:N*T*Cmediatek,mt6358-dynamic_loading_throttling mtk_dynamic_loading_throttling
@@ -200,6 +208,8 @@ alias of:N*T*Cmediatek,mt6363-dynamic_loading_throttling mtk_dynamic_loading_thr
 alias of:N*T*Cmediatek,mt6363-dynamic_loading_throttlingC* mtk_dynamic_loading_throttling
 alias of:N*T*Cmediatek,mt6377-dynamic_loading_throttling mtk_dynamic_loading_throttling
 alias of:N*T*Cmediatek,mt6377-dynamic_loading_throttlingC* mtk_dynamic_loading_throttling
+alias of:N*T*Cicnl9916x,hdp,dsi,vdo,hx,csot,120hz,ko3 icnl9916x_hdp_dsi_vdo_hx_csot_120hz_ko3
+alias of:N*T*Cicnl9916x,hdp,dsi,vdo,hx,csot,120hz,ko3C* icnl9916x_hdp_dsi_vdo_hx_csot_120hz_ko3
 alias of:N*T*Cmediatek,mt8183-dvfsrc mtk_dvfsrc_regulator
 alias of:N*T*Cmediatek,mt8183-dvfsrcC* mtk_dvfsrc_regulator
 alias of:N*T*Cmediatek,mt8192-dvfsrc mtk_dvfsrc_regulator
@@ -252,6 +262,8 @@ alias of:N*T*Cmediatek,mt6768-mmqos mmqos_mt6768
 alias of:N*T*Cmediatek,mt6768-mmqosC* mmqos_mt6768
 alias of:N*T*Cmediatek,spi_slave spi_slave
 alias of:N*T*Cmediatek,spi_slaveC* spi_slave
+alias of:N*T*Cnt36528a,hdp,dsi,vdo,tm,tm,120hz,ko2s nt36528a_hdp_dsi_vdo_tm_tm_120hz_ko2s
+alias of:N*T*Cnt36528a,hdp,dsi,vdo,tm,tm,120hz,ko2sC* nt36528a_hdp_dsi_vdo_tm_tm_120hz_ko2s
 alias of:N*T*Cmediatek,mtk-drm-panel-drv-dbi mediatek_drm_panel_drv
 alias of:N*T*Cmediatek,mtk-drm-panel-drv-dbiC* mediatek_drm_panel_drv
 alias of:N*T*Cmediatek,mtk-drm-panel-drv-dpi mediatek_drm_panel_drv
@@ -260,6 +272,8 @@ alias of:N*T*Cmediatek,mtk-drm-panel-drv-dsi mediatek_drm_panel_drv
 alias of:N*T*Cmediatek,mtk-drm-panel-drv-dsiC* mediatek_drm_panel_drv
 alias of:N*T*Cmediatek,mt6363-lvsys-notify pmic_lvsys_notify
 alias of:N*T*Cmediatek,mt6363-lvsys-notifyC* pmic_lvsys_notify
+alias of:N*T*Cnt36528a,hdp,dsi,vdo,tm,tm,120hz,ko2 nt36528a_hdp_dsi_vdo_tm_tm_120hz_ko2
+alias of:N*T*Cnt36528a,hdp,dsi,vdo,tm,tm,120hz,ko2C* nt36528a_hdp_dsi_vdo_tm_tm_120hz_ko2
 alias of:N*T*Cicnl9916x,hdp,dsi,vdo,boe,boe,120hz,kn4 icnl9916x_hdp_dsi_vdo_boe_boe_120hz_kn4
 alias of:N*T*Cicnl9916x,hdp,dsi,vdo,boe,boe,120hz,kn4C* icnl9916x_hdp_dsi_vdo_boe_boe_120hz_kn4
 alias of:N*T*Cmediatek,pbm mtk_pbm
@@ -369,6 +383,8 @@ alias of:N*T*Cmediatek,mt6589-spi spi_mt65xx
 alias of:N*T*Cmediatek,mt6589-spiC* spi_mt65xx
 alias of:N*T*Cmediatek,mt6765-spi spi_mt65xx
 alias of:N*T*Cmediatek,mt6765-spiC* spi_mt65xx
+alias of:N*T*Cmediatek,mt6765-spi_a681l spi_mt65xx
+alias of:N*T*Cmediatek,mt6765-spi_a681lC* spi_mt65xx
 alias of:N*T*Cmediatek,mt6991-spi spi_mt65xx
 alias of:N*T*Cmediatek,mt6991-spiC* spi_mt65xx
 alias of:N*T*Cmediatek,mt6983-spi spi_mt65xx
@@ -401,6 +417,8 @@ alias of:N*T*Cmediatek,mt6779-uart-dma mtk_uart_apdma
 alias of:N*T*Cmediatek,mt6779-uart-dmaC* mtk_uart_apdma
 alias of:N*T*Cmediatek,mt6985-uart-dma mtk_uart_apdma
 alias of:N*T*Cmediatek,mt6985-uart-dmaC* mtk_uart_apdma
+alias of:N*T*Cicnl9951c,fhd,dsi,vdo,txd,hkc,90hz,x1102d icnl9951c_fhd_dsi_vdo_txd_hkc_90hz_x1102d
+alias of:N*T*Cicnl9951c,fhd,dsi,vdo,txd,hkc,90hz,x1102dC* icnl9951c_fhd_dsi_vdo_txd_hkc_90hz_x1102d
 alias of:N*T*Cmediatek,cqdma mtk_cqdma
 alias of:N*T*Cmediatek,cqdmaC* mtk_cqdma
 alias of:N*T*Cmediatek,mt6853-cqdma mtk_cqdma
@@ -1165,8 +1183,12 @@ alias of:N*T*Cmediatek,mt6991-dp-intf mediatek_drm
 alias of:N*T*Cmediatek,mt6991-dp-intfC* mediatek_drm
 alias of:N*T*Cmediatek,mt6899-dp-intf mediatek_drm
 alias of:N*T*Cmediatek,mt6899-dp-intfC* mediatek_drm
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,ko3 ft8057m_hdp_dsi_vdo_txd_boe_120hz_ko3
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,ko3C* ft8057m_hdp_dsi_vdo_txd_boe_120hz_ko3
 alias of:N*T*Ctd4160c,hdp,dsi,vdo,dpt,hkc,120hz,x6840 td4160c_hdp_dsi_vdo_dpt_hkc_120hz_x6840
 alias of:N*T*Ctd4160c,hdp,dsi,vdo,dpt,hkc,120hz,x6840C* td4160c_hdp_dsi_vdo_dpt_hkc_120hz_x6840
+alias of:N*T*Cft8201v,fhd,dsi,vdo,hjr,csot,90hz,x1102d ft8201v_fhd_dsi_vdo_hjr_csot_90hz_x1102d
+alias of:N*T*Cft8201v,fhd,dsi,vdo,hjr,csot,90hz,x1102dC* ft8201v_fhd_dsi_vdo_hjr_csot_90hz_x1102d
 alias block-major-8-* tran_sd_mod
 alias block-major-65-* tran_sd_mod
 alias block-major-66-* tran_sd_mod
@@ -1252,6 +1274,8 @@ alias of:N*T*Cmediatek,usb-meta usb_meta
 alias of:N*T*Cmediatek,usb-metaC* usb_meta
 alias of:N*T*Carm,sec-rng sec_rng
 alias of:N*T*Carm,sec-rngC* sec_rng
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,ko2 ft8057m_hdp_dsi_vdo_txd_boe_120hz_ko2
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,ko2C* ft8057m_hdp_dsi_vdo_txd_boe_120hz_ko2
 alias platform:musb-hdrc musb_hdrc
 alias of:N*T*Cmediatek,mt6789-usb20 musb_hdrc
 alias of:N*T*Cmediatek,mt6789-usb20C* musb_hdrc
@@ -1277,6 +1301,8 @@ alias of:N*T*Cmediatek,mt6577-uart 8250_mtk
 alias of:N*T*Cmediatek,mt6577-uartC* 8250_mtk
 alias of:N*T*Cmediatek,mt6985-uart 8250_mtk
 alias of:N*T*Cmediatek,mt6985-uartC* 8250_mtk
+alias of:N*T*Ctd4160c,hdp,dsi,vdo,dpt,hkc,120hz,ko3 td4160c_hdp_dsi_vdo_dpt_hkc_120hz_ko3
+alias of:N*T*Ctd4160c,hdp,dsi,vdo,dpt,hkc,120hz,ko3C* td4160c_hdp_dsi_vdo_dpt_hkc_120hz_ko3
 alias of:N*T*Cmediatek,mt6323-rtc rtc_mt6397
 alias of:N*T*Cmediatek,mt6323-rtcC* rtc_mt6397
 alias of:N*T*Cmediatek,mt6357-rtc rtc_mt6397
@@ -1619,6 +1645,10 @@ alias of:N*T*Cmediatek,mt6397C* mt6397
 alias platform:mt6397 mt6397
 alias of:N*T*Ctd4160c,hdp,dsi,vdo,dpt,ctc,120hz,kn4 td4160c_hdp_dsi_vdo_dpt_ctc_120hz_kn4
 alias of:N*T*Ctd4160c,hdp,dsi,vdo,dpt,ctc,120hz,kn4C* td4160c_hdp_dsi_vdo_dpt_ctc_120hz_kn4
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,ko2s ft8057m_hdp_dsi_vdo_txd_boe_120hz_ko2s
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,ko2sC* ft8057m_hdp_dsi_vdo_txd_boe_120hz_ko2s
+alias of:N*T*Cicnl9916x,hdp,dsi,vdo,hx,csot,120hz,a681l icnl9916x_hdp_dsi_vdo_hx_csot_120hz_a681l
+alias of:N*T*Cicnl9916x,hdp,dsi,vdo,hx,csot,120hz,a681lC* icnl9916x_hdp_dsi_vdo_hx_csot_120hz_a681l
 alias of:N*T*Cmediatek,mt6873-dvfsrc mtk_emi
 alias of:N*T*Cmediatek,mt6873-dvfsrcC* mtk_emi
 alias of:N*T*Cmediatek,mt6853-dvfsrc mtk_emi
@@ -1671,6 +1701,8 @@ alias of:N*T*Cmediatek,mt6359p-auxadc mt635x_auxadc
 alias of:N*T*Cmediatek,mt6359p-auxadcC* mt635x_auxadc
 alias of:N*T*Cft8201p,fhd,dsi,vdo,txd,hkc,90hz,x1102 ft8201p_fhd_dsi_vdo_txd_hkc_90hz_x1102
 alias of:N*T*Cft8201p,fhd,dsi,vdo,txd,hkc,90hz,x1102C* ft8201p_fhd_dsi_vdo_txd_hkc_90hz_x1102
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,x6840c ft8057m_hdp_dsi_vdo_txd_boe_120hz_x6840c
+alias of:N*T*Cft8057m,hdp,dsi,vdo,txd,boe,120hz,x6840cC* ft8057m_hdp_dsi_vdo_txd_boe_120hz_x6840c
 # Aliases extracted from modules themselves.
 alias of:N*T*Ctranssion,tc30_charger tc_tc30_algo
 alias of:N*T*Ctranssion,tc30_chargerC* tc_tc30_algo
